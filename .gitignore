@@ -1,0 +1,50 @@
+# Java / Maven
+*.class
+*.jar
+*.war
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Go
+report-service/bin/
+
+# Flutter / Dart
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/pubspec.lock
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / Secrets
+.env
+*.pem
+*.key
+*.crt
+
+# Logs
+*.log
+
+# Node (if any tooling)
+node_modules/
+
+# Docker
+*.tar
+
+# Misc
+projeto/
